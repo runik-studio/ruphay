@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabañas Ruphay - Santa Rosa de Calamuchita</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        .parallax-container {
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+        .parallax-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -100;
+            transform: translateX(-50%) translateY(-50%);
+            object-fit: cover;
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #d4e09b;
+        }
+        .section-title {
+            @apply text-4xl font-display text-stone-800 mb-4;
+        }
+        .section-subtitle {
+            @apply text-lg text-stone-600 max-w-2xl mx-auto;
+        }
+        .card {
+            @apply bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105;
+        }
+    </style>
+</head>
+<body class="bg-lime-50 text-stone-700">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent text-white">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold font-display">
+                <img id="logo-image" alt="Logo Cabañas Ruphay" class="h-16">
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#bienvenidos" class="nav-link">Bienvenidos</a>
+                <a href="#complejo" class="nav-link">Complejo</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#comodidades" class="nav-link">Comodidades</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-stone-900 bg-opacity-90">
+            <a href="#bienvenidos" class="block py-2 px-4 text-sm hover:bg-stone-700">Bienvenidos</a>
+            <a href="#complejo" class="block py-2 px-4 text-sm hover:bg-stone-700">Complejo</a>
+            <a href="#servicios" class="block py-2 px-4 text-sm hover:bg-stone-700">Servicios</a>
+            <a href="#comodidades" class="block py-2 px-4 text-sm hover:bg-stone-700">Comodidades</a>
+            <a href="#contacto" class="block py-2 px-4 text-sm hover:bg-stone-700">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Hero Section con Parallax Video -->
+    <section class="parallax-container">
+        <video autoplay muted loop playsinline class="parallax-video" id="hero-video">
+            <!-- El 'src' de este video se establece con JavaScript más abajo -->
+        </video>
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center text-center text-white p-4">
+            <h1 class="text-5xl md:text-7xl font-display font-bold mb-4 animate-fade-in-down">Bienvenido a Cabañas Ruphay</h1>
+            <p class="text-xl md:text-2xl max-w-3xl animate-fade-in-up">Tu refugio en el corazón de las sierras de Córdoba.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Bienvenidos -->
+        <section id="bienvenidos" class="py-20 px-6 text-center">
+            <div class="container mx-auto">
+                <h2 class="section-title">Una elección para disfrutar</h2>
+                <p class="section-subtitle mb-8">
+                    Elegir un destino para disfrutar de nuestras vacaciones no siempre es una tarea sencilla. Son muchos los factores que inciden en la decisión final.
+                </p>
+                <div class="max-w-4xl mx-auto text-left space-y-4">
+                    <p>Las sierras de Córdoba, particularmente el Valle de Calamuchita, se ha convertido en un polo turístico de gran relevancia. La capacitación en la atención al cliente, el mejoramiento y ampliación de la infraestructura y la promoción de diversas actividades recreativas contribuyeron en gran medida al atractivo de la región.</p>
+                    <p>Entonces, para decidir donde alojarnos, ya no pasa solamente por una cuestión de gustos, sino que también debemos informarnos adecuadamente. Para ello, el complejo de cabañas Ruphay dispuso de este sitio web, con el objetivo de que Ud. nos conozca y se interese por nuestra propuesta.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Complejo -->
+        <section id="complejo" class="py-20 px-6 bg-emerald-50">
+            <div class="container mx-auto text-center">
+                <h2 class="section-title">Nuestro Complejo</h2>
+                <p class="section-subtitle mb-12">
+                    Contamos con una hostería completamente equipada y 6 cabañas diseñadas para tu máximo confort.
+                </p>
+                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                    <!-- Card Hostería -->
+                    <div class="card">
+                        <img id="hosteria-image" alt="Vista de la hostería del complejo" class="w-full h-56 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold font-display text-gray-800 mb-2">Hostería</h3>
+                            <p class="text-gray-600 mb-4">4 habitaciones dobles con baño privado, sommiers y aire acondicionado. Además, un Departamento Matrimonial y uno Triple, ambos con cocina.</p>
+                            <a href="#comodidades" class="text-emerald-800 font-semibold hover:underline">Ver más detalles</a>
+                        </div>
+                    </div>
+                    <!-- Card Cabañas -->
+                    <div class="card">
+                        <img id="cabanas-image" alt="Exterior de una de las cabañas" class="w-full h-56 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold font-display text-gray-800 mb-2">Cabañas</h3>
+                            <p class="text-gray-600 mb-4">El complejo cuenta con 6 cabañas de dos pisos totalmente equipadas para hasta 6 personas, con todas las comodidades que necesitas.</p>
+                            <a href="#comodidades" class="text-emerald-800 font-semibold hover:underline">Ver más detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="py-20 px-6">
+            <div class="container mx-auto text-center">
+                <h2 class="section-title">Servicios y Confort</h2>
+                <p class="section-subtitle mb-12">
+                    Te proponemos servicios indispensables para tu seguridad y confort, pensados para que solo te preocupes por disfrutar.
+                </p>
+                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto text-left">
+                    <div>
+                        <h3 class="text-2xl font-bold font-display text-gray-800 mb-4">Servicios Incluidos</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-emerald-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span><strong>Atención profesional:</strong> Trato cordial y familiar por personal altamente capacitado.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-emerald-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span><strong>Seguridad:</strong> Servicio de monitoreo con sensores y sereno de noche.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-emerald-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span><strong>Wi-Fi:</strong> Acceso inalámbrico a internet de alta velocidad gratuito.</span>
+                            </li>
+                             <li class="flex items-start">
+                                <svg class="w-6 h-6 text-emerald-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span><strong>Servicio de mucamas:</strong> El orden y la limpieza son nuestra prioridad.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold font-display text-gray-800 mb-4">Servicios Opcionales (con cargo)</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-emerald-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"></path></svg>
+                                <span><strong>Desayuno seco:</strong> Canasta matutina con criollos y medialunas.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-emerald-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"></path></svg>
+                                <span><strong>Servicio de niñera:</strong> Personal responsable para el cuidado de los más pequeños (solicitar con anticipación).</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comodidades -->
+        <section id="comodidades" class="py-20 px-6 bg-emerald-50">
+            <div class="container mx-auto text-center">
+                <h2 class="section-title">Instalaciones Pensadas para Vos</h2>
+                <p class="section-subtitle mb-12">
+                    Con el concepto claro de brindar comodidad, calidad y practicidad hemos dispuesto de las siguientes instalaciones.
+                </p>
+                <div class="grid lg:grid-cols-2 gap-12 text-left">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold font-display text-gray-800 mb-4">Características de las Cabañas</h3>
+                        <ul class="space-y-2 list-disc list-inside">
+                            <li>Cabañas de dos pisos para seis (6) personas</li>
+                            <li>Dos (2) baños por cabaña</li>
+                            <li>Cocina equipada con microondas, anafe y heladera</li>
+                            <li>Habitaciones con sommier de 2 plazas y 4 camas individuales</li>
+                            <li>Living Comedor y TV con Cable</li>
+                            <li>Vajilla completa y Ropa de blanco</li>
+                            <li>Cunas disponibles</li>
+                            <li>Calefacción y ventiladores de techo</li>
+                            <li>Cocheras y parrilleros individuales</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold font-display text-gray-800 mb-4">Características de la Hostería</h3>
+                         <ul class="space-y-2 list-disc list-inside">
+                            <li>4 habitaciones dobles con baño privado</li>
+                            <li>Sommiers y aire acondicionado</li>
+                            <li>Cocheras, TV por Cable, heladera, Philips Cucine</li>
+                            <li>Departamento matrimonial con cocina</li>
+                            <li>Departamento triple con cocina</li>
+                        </ul>
+                        <h3 class="text-2xl font-bold font-display text-gray-800 mt-6 mb-4">Comodidades Generales</h3>
+                        <ul class="space-y-2 list-disc list-inside">
+                            <li>Pileta con solarium</li>
+                            <li>Recepción con hogar a leña</li>
+                            <li>Wi-Fi en todo el complejo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+     
+    <!-- Contacto y Footer -->
+    <footer id="contacto" class="bg-stone-900 text-stone-200 pt-16 pb-8 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                 <h2 class="text-4xl font-display mb-4 text-white">Contacto y Reservas</h2>
+                 <p class="text-lg text-stone-300">¡Estamos esperando tu consulta para que vivas la experiencia Ruphay!</p>
+            </div>
+
+            <!-- Formulario de Contacto -->
+            <div class="max-w-xl mx-auto mb-16">
+                <form id="contact-form" class="space-y-4">
+                    <div>
+                        <label for="name" class="sr-only">Nombre</label>
+                        <input type="text" name="name" id="name" placeholder="Tu Nombre" required class="w-full p-3 rounded-md bg-stone-800 border border-stone-700 text-white placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label for="email" class="sr-only">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Tu Correo Electrónico" required class="w-full p-3 rounded-md bg-stone-800 border border-stone-700 text-white placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label for="message" class="sr-only">Mensaje</label>
+                        <textarea name="message" id="message" rows="4" placeholder="Escribe tu consulta aquí..." required class="w-full p-3 rounded-md bg-stone-800 border border-stone-700 text-white placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-700 text-white font-bold py-3 px-6 rounded-md hover:bg-emerald-600 transition duration-300">Enviar Consulta</button>
+                </form>
+                <div id="form-success-message" class="hidden mt-4 text-center p-3 rounded-md bg-green-200 text-green-800">
+                    ¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Dirección</h4>
+                    <p>Avda. Fuerza Aérea 150</p>
+                    <p>Santa Rosa de Calamuchita (CP: 5196)</p>
+                    <p>Córdoba, Argentina</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Reservas</h4>
+                    <p>Celular: <a href="tel:+543546650105" class="hover:text-emerald-300">+54 3546 65-0105</a></p>
+                    <p>Email: <a href="mailto:info@cabanasruphay.com.ar" class="hover:text-emerald-300">info@cabanasruphay.com.ar</a></p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Consultas</h4>
+                    <p>Para cualquier otra consulta, no dudes en escribirnos a nuestro email.</p>
+                     <p><a href="mailto:info@cabanasruphay.com.ar" class="hover:text-emerald-300">info@cabanasruphay.com.ar</a></p>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-stone-700 text-center text-sm text-stone-400">
+                <a href="https://www.runik.studio">&copy; 2025 Runik Studio. Todos los derechos reservados.</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        const assets = {
+            heroVideo: './assets/VID_20251020_121125_431.mp4',
+            hosteriaImage: './assets/complejo02.jpg',
+            cabanasImage: './assets/cabanas01.jpg',
+            logoImage: './assets/logo3.png', // Espacio agregado para el logo
+        };
+
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const heroVideoEl = document.getElementById('hero-video');
+            if(heroVideoEl) heroVideoEl.src = assets.heroVideo;
+
+            const hosteriaImageEl = document.getElementById('hosteria-image');
+            if(hosteriaImageEl) hosteriaImageEl.src = assets.hosteriaImage;
+
+            const cabanasImageEl = document.getElementById('cabanas-image');
+            if(cabanasImageEl) cabanasImageEl.src = assets.cabanasImage;
+            
+            const logoImageEl = document.getElementById('logo-image');
+            if(logoImageEl) logoImageEl.src = assets.logoImage;
+
+
+            // Lógica para el menú móvil
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Lógica para el formulario de contacto
+            const contactForm = document.getElementById('contact-form');
+            const successMessage = document.getElementById('form-success-message');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Simulación de envío
+                    if (successMessage) {
+                        successMessage.classList.remove('hidden');
+                    }
+                    contactForm.reset();
+
+                    setTimeout(() => {
+                        if (successMessage) {
+                            successMessage.classList.add('hidden');
+                        }
+                    }, 5000); // Ocultar mensaje después de 5 segundos
+                });
+            }
+
+            // Lógica para el efecto parallax y el cambio de color del header
+            const video = document.querySelector('.parallax-video');
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                const scrollPosition = window.scrollY;
+                
+                // Efecto parallax
+                if(video) {
+                    video.style.transform = `translateX(-50%) translateY(calc(-50% + ${scrollPosition * 0.3}px))`;
+                }
+                
+                // Cambio de estilo del header al hacer scroll
+                if (scrollPosition > 50) {
+                    header.classList.add('bg-stone-900', 'shadow-lg');
+                    header.classList.remove('bg-transparent', 'text-white');
+                    header.classList.add('text-stone-200');
+                } else {
+                    header.classList.remove('bg-stone-900', 'shadow-lg');
+                    header.classList.add('bg-transparent', 'text-white');
+                    header.classList.remove('text-stone-200');
+                }
+            });
+
+            // Lógica para el scroll suave
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Ocultar menú móvil después de hacer clic
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
